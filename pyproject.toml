@@ -1,0 +1,9 @@
+[project]
+name = "archon-cli"
+version = "0.0.1"
+dependencies = [
+    "click>=8.0.0"
+]
+
+[project.scripts]
+archon-cli = "archon_cli.main:cli"
